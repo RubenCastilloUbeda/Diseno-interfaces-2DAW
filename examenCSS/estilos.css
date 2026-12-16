@@ -1,0 +1,361 @@
+/*
+  Tipografía (solo fuentes del sistema)
+  Títulos y logo:  Georgia, "Times New Roman", serif
+  Resto del texto: system-ui, -apple-system, "Segoe UI", sans-serif
+*/
+
+:root {
+  --crema: #fbf5e8;
+  --azucar: #fffdf8;
+  --cacao: #3b2417;
+  --granate: #7c1f2c;
+  --miel: #d99a3c;
+  --pistacho: #8fa77a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+}
+
+header {
+  background-color: var(--granate);
+  color: var(--azucar);
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 32px;
+
+    .logo {
+      font-style: italic;
+      font-size: 24px;
+    }
+
+    .enlaces {
+      margin-top: 10px;
+
+      &:hover {
+        text-decoration: solid;
+      }
+    }
+
+    @media (width >=768px) {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+    }
+  }
+
+  .seccionPrincipal {
+
+    .principal {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding-block: 32px;
+    }
+
+    .navidad {
+      color: var(--miel);
+      text-transform: uppercase;
+    }
+
+    span {
+      color: var(--miel);
+    }
+
+    h1 {
+      text-align: center;
+      margin: 8px 20px 8px 20px;
+
+      @media (width >=768px) {
+        font-size: 54px;
+      }
+    }
+
+    p {
+      text-align: center;
+      margin: 8px 20px 20px 20px;
+    }
+
+    .botonPedido {
+      background-color: var(--miel);
+      color: black;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      border-radius: 40px;
+      padding: 14px 32px;
+
+      &:hover {
+        background-color: var(--azucar);
+        color: black;
+        transition: transform 1s;
+        transform: translateY(-10px)
+      }
+    }
+
+    img {
+      margin-top: 40px;
+      max-width: 60%;
+      max-height: 60%;
+
+      @media (width >=768px) {
+        max-width: 40%;
+      }
+    }
+
+    @media (width >=768px) {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+    }
+  }
+}
+
+main {
+
+  #dulces {
+    background: var(--crema);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 32px;
+    gap: 15px;
+
+    .dulces {
+      color: var(--miel);
+      text-transform: uppercase;
+      font-size: 22px;
+    }
+
+    h2 {
+      color: var(--granate);
+    }
+
+    h3 {
+      font-weight: lighter;
+    }
+
+    span {
+      color: var(--granate);
+      font-weight: bold;
+    }
+
+    .turron {
+      margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      gap: 5px;
+
+      img {
+        background: var(--azucar);
+        padding: 16px 32px;
+        border: solid 1px var(--miel);
+        border-radius: 50% 50% 0 0;
+        width: 350px;
+      }
+
+      &:hover {
+        transition: transform 1s;
+        transform: translateY(-10px)
+      }
+    }
+
+    .choco {
+      margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      gap: 5px;
+
+      img {
+        background: var(--azucar);
+        padding: 16px 32px;
+        border: solid 1px var(--miel);
+        border-radius: 50% 50% 0 0;
+        width: 350px;
+      }
+
+      &:hover {
+        transition: transform 1s;
+        transform: translateY(-10px)
+      }
+    }
+
+    .polvoron {
+      margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      gap: 5px;
+
+      img {
+        background: var(--azucar);
+        padding: 16px 32px;
+        border: solid 1px var(--miel);
+        border-radius: 50% 50% 0 0;
+        width: 350px;
+      }
+
+      &:hover {
+        transition: transform 1s;
+        transform: translateY(-10px)
+      }
+    }
+
+    .tarjetas {
+      @media (width >=768px) {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 15px;
+        margin-left: 15px;
+        margin-right: 15px;
+      }
+    }
+  }
+
+  #pedir {
+    background-color: var(--cacao);
+    min-height: 60vh;
+    color: var(--miel);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+
+    @media (width >=768px) {
+      min-height: 40vh;
+    }
+
+    h2 {
+      @media (width >=768px) {
+        font-size: 40px;
+      }
+    }
+
+    div {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    h4 {
+      color: var(--azucar);
+    }
+
+    p {
+      color: var(--azucar);
+    }
+
+    span {
+      border: solid 1px;
+      border-color: var(--miel);
+      border-radius: 100%;
+      padding: 8px;
+      font-size: 32px;
+    }
+
+    .orden {
+      @media (width >=768px) {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 30px;
+        margin-left: 15px;
+        margin-right: 15px;
+      }
+    }
+  }
+
+
+}
+
+footer {
+  background: var(--granate);
+  min-height: 30vh;
+  padding: 50px;
+  color: var(--azucar);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 32px;
+
+  .footerLogo {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .footerHorario {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+
+    span {
+      color: var(--miel);
+    }
+  }
+
+  .footerContacto {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+
+    span {
+      color: var(--miel);
+    }
+  }
+
+  @media (width >=768px) {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 30px;
+  }
+}
