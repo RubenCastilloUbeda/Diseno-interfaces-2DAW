@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abeto · Navidad 2026</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header id="inicio">
+        <nav class="contenedor navegacion" aria-label="Navegación principal">
+            <a class="marca" href="#inicio">abeto</a>
+            <ul>
+                <li><a href="#coleccion">Colección</a></li>
+                <li><a href="#adviento">Adviento</a></li>
+                <li><a href="#talleres">Talleres</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="portada" aria-labelledby="titulo-portada">
+            <div class="contenedor contenido-portada">
+                <div class="presentacion">
+                    <p class="antetitulo">Navidad 2026</p>
+                    <h1 id="titulo-portada">El invierno,<br><em>despacio.</em></h1>
+                    <p class="descripcion">Objetos pequeños y hechos a mano para las noches más largas del año.</p>
+                    <a class="boton" href="#coleccion">Ver la colección</a>
+                </div>
+                <img class="ilustracion-portada" src="img/portada.svg" alt="Abetos decorados bajo la luna y la nieve" width="600" height="800">
+            </div>
+        </section>
+
+        <section id="coleccion" class="contenedor" aria-labelledby="titulo-coleccion">
+            <hgroup class="cabecera-seccion">
+                <p class="antetitulo">La colección</p>
+                <h2 id="titulo-coleccion">Tres regalos sin prisa</h2>
+            </hgroup>
+            <div class="productos">
+                <article class="producto">
+                    <div class="imagen-producto">
+                        <img src="img/vela.svg" alt="Vela roja con una estrella dorada y una ramita de pino" width="400" height="400">
+                    </div>
+                    <h3>Vela de pino</h3>
+                    <p>Cera vegetal, 40 horas de luz.</p>
+                    <p class="precio">18 €</p>
+                </article>
+                <article class="producto">
+                    <div class="imagen-producto">
+                        <img src="img/taza.svg" alt="Taza verde con una franja dorada y un copo de nieve" width="400" height="400">
+                    </div>
+                    <h3>Taza de invierno</h3>
+                    <p>Cerámica torneada a mano.</p>
+                    <p class="precio">24 €</p>
+                </article>
+                <article class="producto">
+                    <div class="imagen-producto">
+                        <img src="img/caja.svg" alt="Caja de regalo verde con un lazo dorado" width="400" height="400">
+                    </div>
+                    <h3>Caja sorpresa</h3>
+                    <p>Tres detalles envueltos en papel.</p>
+                    <p class="precio">35 €</p>
+                </article>
+            </div>
+        </section>
+
+        <aside id="mensaje-navidad" aria-label="Nuestro deseo para estas fiestas">
+            <span class="estrella" aria-hidden="true">✦</span>
+            <blockquote>Lo mejor de diciembre cabe en una mesa y dura toda la noche.</blockquote>
+        </aside>
+
+        <section id="adviento" class="contenedor" aria-labelledby="titulo-adviento">
+            <hgroup class="cabecera-seccion">
+                <p class="antetitulo">Calendario de adviento</p>
+                <h2 id="titulo-adviento">Una puerta cada día</h2>
+            </hgroup>
+            <ol class="calendario" aria-label="Días de diciembre">
+                <li class="dia-pasado">1</li>
+                <li class="dia-pasado">2</li>
+                <li class="dia-pasado">3</li>
+                <li class="dia-pasado">4</li>
+                <li class="dia-pasado">5</li>
+                <li class="dia-pasado">6</li>
+                <li class="dia-pasado">7</li>
+                <li class="dia-pasado">8</li>
+                <li class="dia-pasado">9</li>
+                <li class="dia-pasado">10</li>
+                <li class="dia-pasado">11</li>
+                <li class="dia-pasado">12</li>
+                <li class="dia-actual" aria-current="date">13</li>
+                <li>14</li>
+                <li>15</li>
+                <li>16</li>
+                <li>17</li>
+                <li>18</li>
+                <li>19</li>
+                <li>20</li>
+                <li>21</li>
+                <li>22</li>
+                <li>23</li>
+                <li class="dia-nochebuena">24</li>
+            </ol>
+        </section>
+
+        <section id="talleres" class="contenedor" aria-labelledby="titulo-talleres">
+            <hgroup class="cabecera-seccion">
+                <p class="antetitulo">Talleres</p>
+                <h2 id="titulo-talleres">Hacer con las manos</h2>
+            </hgroup>
+            <ul class="lista-talleres">
+                <li class="taller">
+                    <time datetime="2026-12-18">18 dic</time>
+                    <h3>Coronas de acebo</h3>
+                    <p>18:00 · 8 plazas</p>
+                </li>
+                <li class="taller">
+                    <time datetime="2026-12-19">19 dic</time>
+                    <h3>Velas vertidas</h3>
+                    <p>11:00 · 10 plazas</p>
+                </li>
+                <li class="taller">
+                    <time datetime="2026-12-22">22 dic</time>
+                    <h3>Envolver con tela</h3>
+                    <p>19:00 · 12 plazas</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="postal" aria-labelledby="titulo-postal">
+            <h2 id="titulo-postal">Recibe nuestra postal</h2>
+            <p>Un solo correo antes de Nochebuena.</p>
+            <form action="#postal" method="get">
+                <label class="solo-lectores" for="correo">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" placeholder="tu@correo.es" autocomplete="email" required>
+                <button class="boton" type="submit">Apuntarme</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="pie">
+        <div class="contenedor contenido-pie">
+            <a class="marca" href="#inicio">abeto</a>
+            <p>Felices fiestas · <a href="mailto:hola@abeto.example">hola@abeto.example</a></p>
+        </div>
+    </footer>
+</body>
+</html>
